@@ -1,0 +1,6 @@
+{
+  "name": "Al Farooq Laptops",
+  "description": "Offline-first laptop spare parts and accessories inventory, counter POS, and delta-log cloud sync system for Al Farooq Laptops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
